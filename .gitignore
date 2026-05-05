@@ -44,3 +44,6 @@ yarn-error.log*
 
 # generated wallet info
 wallet.txt
+
+# tracking notes
+docs/Additional-Notes.md
