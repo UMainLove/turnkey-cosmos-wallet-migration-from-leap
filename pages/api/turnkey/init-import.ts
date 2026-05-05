@@ -25,6 +25,8 @@ import { initImportWallet } from '@/lib/turnkey/activities';
 
 interface InitImportResponseBody {
   importBundle: string;
+  organizationId: string;
+  userId: string;
 }
 
 export default async function handler(
@@ -41,7 +43,11 @@ export default async function handler(
       organizationId: config.organizationId,
       userId: config.userId,
     });
-    res.status(200).json({ importBundle });
+    res.status(200).json({
+      importBundle,
+      organizationId: config.organizationId,
+      userId: config.userId,
+    });
   } catch (err) {
     handleApiError(res, err);
   }
