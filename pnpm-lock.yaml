@@ -22,7 +22,7 @@ dependencies:
     version: 1.9.7
   '@turnkey/cosmjs':
     specifier: ^0.6.13
-    version: 0.6.14(react-dom@18.3.1)(react@18.3.1)(typescript@5.9.3)
+    version: 0.6.14(react-dom@18.3.1)(react@18.3.1)(typescript@6.0.3)
   '@turnkey/http':
     specifier: 2.21.0
     version: 2.21.0
@@ -63,7 +63,7 @@ devDependencies:
     version: 8.57.1
   eslint-config-next:
     specifier: ^14.2.5
-    version: 14.2.35(eslint@8.57.1)(typescript@5.9.3)
+    version: 14.2.35(eslint@8.57.1)(typescript@6.0.3)
   postcss:
     specifier: ^8.4.38
     version: 8.5.13
@@ -74,8 +74,8 @@ devDependencies:
     specifier: ^3.4.4
     version: 3.4.19
   typescript:
-    specifier: ^5.4.5
-    version: 5.9.3
+    specifier: ^6.0.3
+    version: 6.0.3
   vitest:
     specifier: ^1.6.0
     version: 1.6.1(@types/node@20.19.39)
@@ -1354,7 +1354,7 @@ packages:
       sha256-uint8array: 0.10.7
     dev: false
 
-  /@turnkey/cosmjs@0.6.14(react-dom@18.3.1)(react@18.3.1)(typescript@5.9.3):
+  /@turnkey/cosmjs@0.6.14(react-dom@18.3.1)(react@18.3.1)(typescript@6.0.3):
     resolution: {integrity: sha512-X3FwYkoojFx0AOmB5D9NgrNyD0uIGcjT/lvu5/FZHG+NRjLFsx2VecgOMJW3K8+6l/+gd1HYJuM40yCDY98Qdg==}
     engines: {node: '>=18.0.0'}
     dependencies:
@@ -1364,8 +1364,8 @@ packages:
       '@cosmjs/proto-signing': 0.31.3
       '@turnkey/api-key-stamper': 0.4.4
       '@turnkey/http': 2.21.0
-      '@turnkey/sdk-browser': 1.16.0(typescript@5.9.3)
-      '@turnkey/sdk-server': 2.4.0(react-dom@18.3.1)(react@18.3.1)(typescript@5.9.3)
+      '@turnkey/sdk-browser': 1.16.0(typescript@6.0.3)
+      '@turnkey/sdk-server': 2.4.0(react-dom@18.3.1)(react@18.3.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@babel/core'
       - '@opentelemetry/api'
@@ -1421,7 +1421,7 @@ packages:
     engines: {node: '>=18.0.0'}
     dev: false
 
-  /@turnkey/sdk-browser@1.16.0(typescript@5.9.3):
+  /@turnkey/sdk-browser@1.16.0(typescript@6.0.3):
     resolution: {integrity: sha512-GZlwegLdFLqkzWxnqtAJCMalQSc1pWZXT1dt/MwF4YFVsZglxaK4CK5apvCRzVU9y4WoAnzmpDG+JVujnfB7lg==}
     engines: {node: '>=18.0.0'}
     dependencies:
@@ -1430,7 +1430,7 @@ packages:
       '@turnkey/encoding': 0.4.0
       '@turnkey/http': 2.21.0
       '@turnkey/iframe-stamper': 2.2.0
-      '@turnkey/wallet-stamper': 1.0.3(typescript@5.9.3)
+      '@turnkey/wallet-stamper': 1.0.3(typescript@6.0.3)
       '@turnkey/webauthn-stamper': 0.5.0
       bs58check: 3.0.1
       buffer: 6.0.3
@@ -1444,13 +1444,13 @@ packages:
       - zod
     dev: false
 
-  /@turnkey/sdk-server@2.4.0(react-dom@18.3.1)(react@18.3.1)(typescript@5.9.3):
+  /@turnkey/sdk-server@2.4.0(react-dom@18.3.1)(react@18.3.1)(typescript@6.0.3):
     resolution: {integrity: sha512-nocswHmW+P1pHdNPC1AaJTPK0qBbNztnIGy+ttItH/8lqX7VBSjbY+yRjh58YjYF9u327Nm0bTPLjLLjPA548g==}
     engines: {node: '>=18.0.0'}
     dependencies:
       '@turnkey/api-key-stamper': 0.4.4
       '@turnkey/http': 2.21.0
-      '@turnkey/wallet-stamper': 1.0.3(typescript@5.9.3)
+      '@turnkey/wallet-stamper': 1.0.3(typescript@6.0.3)
       buffer: 6.0.3
       cross-fetch: 3.2.0
       next: 15.5.15(react-dom@18.3.1)(react@18.3.1)
@@ -1470,13 +1470,13 @@ packages:
       - zod
     dev: false
 
-  /@turnkey/wallet-stamper@1.0.3(typescript@5.9.3):
+  /@turnkey/wallet-stamper@1.0.3(typescript@6.0.3):
     resolution: {integrity: sha512-8DMuVPo/u8oIzQ9Snsa24ZQO3nXVMfpd8VnlPLfZiW2jjZHPFyBGCJOYSArfp+W2xoudpYVu//JElBAVxk/u/g==}
     dependencies:
       '@turnkey/crypto': 2.3.1
       '@turnkey/encoding': 0.4.0
     optionalDependencies:
-      viem: 2.48.8(typescript@5.9.3)
+      viem: 2.48.8(typescript@6.0.3)
     transitivePeerDependencies:
       - bufferutil
       - typescript
@@ -1542,7 +1542,7 @@ packages:
       csstype: 3.2.3
     dev: true
 
-  /@typescript-eslint/eslint-plugin@8.59.1(@typescript-eslint/parser@8.59.1)(eslint@8.57.1)(typescript@5.9.3):
+  /@typescript-eslint/eslint-plugin@8.59.1(@typescript-eslint/parser@8.59.1)(eslint@8.57.1)(typescript@6.0.3):
     resolution: {integrity: sha512-BOziFIfE+6osHO9FoJG4zjoHUcvI7fTNBSpdAwrNH0/TLvzjsk2oo8XSSOT2HhqUyhZPfHv4UOffoJ9oEEQ7Ag==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
@@ -1551,21 +1551,21 @@ packages:
       typescript: '>=4.8.4 <6.1.0'
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       '@typescript-eslint/scope-manager': 8.59.1
-      '@typescript-eslint/type-utils': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/type-utils': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.59.1
       eslint: 8.57.1
       ignore: 7.0.5
       natural-compare: 1.4.0
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@typescript-eslint/parser@8.59.1(eslint@8.57.1)(typescript@5.9.3):
+  /@typescript-eslint/parser@8.59.1(eslint@8.57.1)(typescript@6.0.3):
     resolution: {integrity: sha512-HDQH9O/47Dxi1ceDhBXdaldtf/WV9yRYMjbjCuNk3qnaTD564qwv61Y7+gTxwxRKzSrgO5uhtw584igXVuuZkA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
@@ -1574,25 +1574,25 @@ packages:
     dependencies:
       '@typescript-eslint/scope-manager': 8.59.1
       '@typescript-eslint/types': 8.59.1
-      '@typescript-eslint/typescript-estree': 8.59.1(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.59.1(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.59.1
       debug: 4.4.3
       eslint: 8.57.1
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@typescript-eslint/project-service@8.59.1(typescript@5.9.3):
+  /@typescript-eslint/project-service@8.59.1(typescript@6.0.3):
     resolution: {integrity: sha512-+MuHQlHiEr00Of/IQbE/MmEoi44znZHbR/Pz7Opq4HryUOlRi+/44dro9Ycy8Fyo+/024IWtw8m4JUMCGTYxDg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.59.1(typescript@5.9.3)
+      '@typescript-eslint/tsconfig-utils': 8.59.1(typescript@6.0.3)
       '@typescript-eslint/types': 8.59.1
       debug: 4.4.3
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1605,16 +1605,16 @@ packages:
       '@typescript-eslint/visitor-keys': 8.59.1
     dev: true
 
-  /@typescript-eslint/tsconfig-utils@8.59.1(typescript@5.9.3):
+  /@typescript-eslint/tsconfig-utils@8.59.1(typescript@6.0.3):
     resolution: {integrity: sha512-/0nEyPbX7gRsk0Uwfe4ALwwgxuA66d/l2mhRDNlAvaj4U3juhUtJNq0DsY8M2AYwwb9rEq2hrC3IcIcEt++iJA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
     dependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
     dev: true
 
-  /@typescript-eslint/type-utils@8.59.1(eslint@8.57.1)(typescript@5.9.3):
+  /@typescript-eslint/type-utils@8.59.1(eslint@8.57.1)(typescript@6.0.3):
     resolution: {integrity: sha512-klWPBR2ciQHS3f++ug/mVnWKPjBUo7icEL3FAO1lhAR1Z1i5NQYZ1EannMSRYcq5qCv5wNALlXr6fksRHyYl7w==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
@@ -1622,12 +1622,12 @@ packages:
       typescript: '>=4.8.4 <6.1.0'
     dependencies:
       '@typescript-eslint/types': 8.59.1
-      '@typescript-eslint/typescript-estree': 8.59.1(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.59.1(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       debug: 4.4.3
       eslint: 8.57.1
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1637,27 +1637,27 @@ packages:
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     dev: true
 
-  /@typescript-eslint/typescript-estree@8.59.1(typescript@5.9.3):
+  /@typescript-eslint/typescript-estree@8.59.1(typescript@6.0.3):
     resolution: {integrity: sha512-OUd+vJS05sSkOip+BkZ/2NS8RMxrAAJemsC6vU3kmfLyeaJT0TftHkV9mcx2107MmsBVXXexhVu4F0TZXyMl4g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
     dependencies:
-      '@typescript-eslint/project-service': 8.59.1(typescript@5.9.3)
-      '@typescript-eslint/tsconfig-utils': 8.59.1(typescript@5.9.3)
+      '@typescript-eslint/project-service': 8.59.1(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.59.1(typescript@6.0.3)
       '@typescript-eslint/types': 8.59.1
       '@typescript-eslint/visitor-keys': 8.59.1
       debug: 4.4.3
       minimatch: 10.2.5
       semver: 7.7.4
       tinyglobby: 0.2.16
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@typescript-eslint/utils@8.59.1(eslint@8.57.1)(typescript@5.9.3):
+  /@typescript-eslint/utils@8.59.1(eslint@8.57.1)(typescript@6.0.3):
     resolution: {integrity: sha512-3pIeoXhCeYH9FSCBI8P3iNwJlGuzPlYKkTlen2O9T1DSeeg8UG8jstq6BLk+Mda0qup7mgk4z4XL4OzRaxZ8LA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
@@ -1667,9 +1667,9 @@ packages:
       '@eslint-community/eslint-utils': 4.9.1(eslint@8.57.1)
       '@typescript-eslint/scope-manager': 8.59.1
       '@typescript-eslint/types': 8.59.1
-      '@typescript-eslint/typescript-estree': 8.59.1(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.59.1(typescript@6.0.3)
       eslint: 8.57.1
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1879,7 +1879,7 @@ packages:
       pretty-format: 29.7.0
     dev: true
 
-  /abitype@1.2.3(typescript@5.9.3):
+  /abitype@1.2.3(typescript@6.0.3):
     resolution: {integrity: sha512-Ofer5QUnuUdTFsBRwARMoWKOH1ND5ehwYhJ3OJ/BQO+StkwQjHw0XyVh4vDttzHB7QOFhPHa/o413PJ82gU/Tg==}
     requiresBuild: true
     peerDependencies:
@@ -1891,7 +1891,7 @@ packages:
       zod:
         optional: true
     dependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
     dev: false
     optional: true
 
@@ -2695,7 +2695,7 @@ packages:
     engines: {node: '>=10'}
     dev: true
 
-  /eslint-config-next@14.2.35(eslint@8.57.1)(typescript@5.9.3):
+  /eslint-config-next@14.2.35(eslint@8.57.1)(typescript@6.0.3):
     resolution: {integrity: sha512-BpLsv01UisH193WyT/1lpHqq5iJ/Orfz9h/NOOlAmTUq4GY349PextQ62K4XpnaM9supeiEn3TaOTeQO07gURg==}
     peerDependencies:
       eslint: ^7.23.0 || ^8.0.0
@@ -2706,8 +2706,8 @@ packages:
     dependencies:
       '@next/eslint-plugin-next': 14.2.35
       '@rushstack/eslint-patch': 1.16.1
-      '@typescript-eslint/eslint-plugin': 8.59.1(@typescript-eslint/parser@8.59.1)(eslint@8.57.1)(typescript@5.9.3)
-      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 8.59.1(@typescript-eslint/parser@8.59.1)(eslint@8.57.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       eslint: 8.57.1
       eslint-import-resolver-node: 0.3.10
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@8.57.1)
@@ -2715,7 +2715,7 @@ packages:
       eslint-plugin-jsx-a11y: 6.10.2(eslint@8.57.1)
       eslint-plugin-react: 7.37.5(eslint@8.57.1)
       eslint-plugin-react-hooks: 5.0.0-canary-7118f5dd7-20230705(eslint@8.57.1)
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - eslint-import-resolver-webpack
       - eslint-plugin-import-x
@@ -2779,7 +2779,7 @@ packages:
       eslint-import-resolver-webpack:
         optional: true
     dependencies:
-      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       debug: 3.2.7
       eslint: 8.57.1
       eslint-import-resolver-node: 0.3.10
@@ -2799,7 +2799,7 @@ packages:
         optional: true
     dependencies:
       '@rtsao/scc': 1.1.0
-      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.59.1(eslint@8.57.1)(typescript@6.0.3)
       array-includes: 3.1.9
       array.prototype.findlastindex: 1.2.6
       array.prototype.flat: 1.3.3
@@ -4093,7 +4093,7 @@ packages:
       safe-push-apply: 1.0.0
     dev: true
 
-  /ox@0.14.20(typescript@5.9.3):
+  /ox@0.14.20(typescript@6.0.3):
     resolution: {integrity: sha512-rby38C3nDn8eQkf29Zgw4hkCZJ64Qqi0zRPWL8ENUQ7JVuoITqrVtwWQgM/He19SCMUEc7hS/Sjw0jIOSLJhOw==}
     requiresBuild: true
     peerDependencies:
@@ -4108,9 +4108,9 @@ packages:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.9.3)
+      abitype: 1.2.3(typescript@6.0.3)
       eventemitter3: 5.0.1
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - zod
     dev: false
@@ -4988,13 +4988,13 @@ packages:
     resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
     dev: false
 
-  /ts-api-utils@2.5.0(typescript@5.9.3):
+  /ts-api-utils@2.5.0(typescript@6.0.3):
     resolution: {integrity: sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA==}
     engines: {node: '>=18.12'}
     peerDependencies:
       typescript: '>=4.8.4'
     dependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
     dev: true
 
   /ts-interface-checker@0.1.13:
@@ -5075,8 +5075,8 @@ packages:
       reflect.getprototypeof: 1.0.10
     dev: true
 
-  /typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+  /typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -5145,7 +5145,7 @@ packages:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
     dev: true
 
-  /viem@2.48.8(typescript@5.9.3):
+  /viem@2.48.8(typescript@6.0.3):
     resolution: {integrity: sha512-Xj3Nrt66SKtn06kczU91ELn9Difr84ZM5A62BTlaisT5lpgt058i2mBkfMZCXHGb1ocOLjzC2ztPhD0Lvky7uQ==}
     requiresBuild: true
     peerDependencies:
@@ -5158,10 +5158,10 @@ packages:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.9.3)
+      abitype: 1.2.3(typescript@6.0.3)
       isows: 1.0.7(ws@8.18.3)
-      ox: 0.14.20(typescript@5.9.3)
-      typescript: 5.9.3
+      ox: 0.14.20(typescript@6.0.3)
+      typescript: 6.0.3
       ws: 8.18.3
     transitivePeerDependencies:
       - bufferutil
