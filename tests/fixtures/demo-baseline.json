@@ -1,0 +1,8 @@
+{
+    "chainHrp": "cheqd",
+    "challenge": "wallet-migration-demo-login-1778014409519",
+    "address": "cheqd1q6k5xu3vv0qhfqwnen4k99sr8agujjh9mnsv47",
+    "publicKeyHexCompressed": "02e058c622a950f38c50aa8e2db88e3a9c9802f2b8344323e21f14821b4b29fcc6",
+    "signatureBase64": "WqEo9gjqG+xlRPHBfJTo2ewuy8UnsrVtOUUgQGmOm+k8lWn2Tc1PQMoKk4X/QyJk6705lX7tcqyJ3jcHv/lmpw==",
+    "digestHex": "509cb65783f18122bcabbd5f6d24d08b3eff3f8e882d60b983fc4ae636f5fac7"
+}
