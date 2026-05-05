@@ -24,8 +24,8 @@ dependencies:
     specifier: ^0.6.13
     version: 0.6.14(react-dom@18.3.1)(react@18.3.1)(typescript@5.9.3)
   '@turnkey/http':
-    specifier: ^2.14.2
-    version: 2.22.0
+    specifier: 2.21.0
+    version: 2.21.0
   '@turnkey/iframe-stamper':
     specifier: ^2.0.0
     version: 2.11.0
@@ -1401,18 +1401,6 @@ packages:
 
   /@turnkey/http@2.21.0:
     resolution: {integrity: sha512-HC7iJa6Y8jIJsnf02uNCLA5NHptrj5ITerxQ014Npft94KpMe1zIxgZtHlL9eF+BGvwr13d0FV4ew2KZ+6JJpg==}
-    engines: {node: '>=16.0.0'}
-    dependencies:
-      '@turnkey/api-key-stamper': 0.4.4
-      '@turnkey/encoding': 0.4.0
-      '@turnkey/webauthn-stamper': 0.5.0
-      cross-fetch: 3.2.0
-    transitivePeerDependencies:
-      - encoding
-    dev: false
-
-  /@turnkey/http@2.22.0:
-    resolution: {integrity: sha512-nkzSIiur68PDEXh0E6fPpgrev0qeMfnVjeh/nWePZpS6TwJ7NGw1i4WRqZ1VkQ+ODmCD2ztKMzUhii9b4pzURg==}
     engines: {node: '>=16.0.0'}
     dependencies:
       '@turnkey/api-key-stamper': 0.4.4

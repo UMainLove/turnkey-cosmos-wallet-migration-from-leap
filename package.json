@@ -32,7 +32,7 @@
     "@cosmjs/encoding": "^0.32.4",
     "@cosmjs/proto-signing": "^0.32.4",
     "@turnkey/cosmjs": "^0.6.13",
-    "@turnkey/http": "^2.14.2",
+    "@turnkey/http": "2.21.0",
     "@turnkey/iframe-stamper": "^2.0.0",
     "@turnkey/webauthn-stamper": "^0.5.0",
     "cosmjs-types": "^0.9.0",
