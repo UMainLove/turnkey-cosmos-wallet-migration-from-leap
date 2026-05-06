@@ -27,7 +27,7 @@ import {
 } from '@/lib/api-helpers';
 import { parentOrgClient } from '@/lib/turnkey/client';
 import { generateApiKeypair } from '@/lib/turnkey/stamper';
-import { createSubOrganizationV7 } from '@/lib/turnkey/activities';
+import { createSubOrganizationV8 } from '@/lib/turnkey/activities';
 import type { TurnkeyApiTypes } from '@/lib/turnkey/types';
 
 interface BootstrapRequestBody {
@@ -81,7 +81,7 @@ export default async function handler(
     const apiKey = await generateApiKeypair();
     const client = parentOrgClient(parentConfig);
 
-    const { subOrganizationId, rootUserId } = await createSubOrganizationV7(client, {
+    const { subOrganizationId, rootUserId } = await createSubOrganizationV8(client, {
       organizationId: parentConfig.organizationId,
       subOrganizationName: body.subOrganizationName ?? DEFAULTS.subOrganizationName,
       rootUserName: body.rootUserName ?? DEFAULTS.rootUserName,

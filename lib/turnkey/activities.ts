@@ -4,7 +4,7 @@
  * Typed wrappers around the four Turnkey activities used in this demo.
  *
  *   parent-stamped:
- *     - createSubOrganizationV7
+ *     - createSubOrganizationV8
  *
  *   sub-org-stamped:
  *     - initImportWallet
@@ -16,10 +16,13 @@
  *   2. Reads the typed result from `activity.result.<*Result>`.
  *   3. Throws if the expected result key is missing.
  *
- * Note on V7 vs V8: @turnkey/http@2.22 generates types for
- * ACTIVITY_TYPE_CREATE_SUB_ORGANIZATION_V7. The Turnkey API also accepts
- * V8, but the typed SDK surface targets V7. V7 supports the layered-auth
- * pattern (rootUsers[].apiKeys + rootUsers[].authenticators) we need.
+ * V8 is the current generated SDK target (@turnkey/http@4.0.0). The intent
+ * shape is v1CreateSubOrganizationIntentV8, which keeps the layered-auth
+ * pattern this demo relies on (rootUsers[].apiKeys + rootUsers[].
+ * authenticators) and adds two optional fields we don't use here
+ * (verificationToken, clientSignature) for the email/SMS/passkey
+ * onboarding flows. The result lives at
+ * activity.result.createSubOrganizationResultV8.
  */
 
 import type { TurnkeyClient } from '@turnkey/http';
@@ -42,7 +45,7 @@ export interface CreateSubOrganizationParams {
   webauthnAttestation: TurnkeyApiTypes['v1Attestation'];
 }
 
-export async function createSubOrganizationV7(
+export async function createSubOrganizationV8(
   client: TurnkeyClient,
   params: CreateSubOrganizationParams,
 ): Promise<{ subOrganizationId: string; rootUserId: string }> {
@@ -53,7 +56,7 @@ export async function createSubOrganizationV7(
   }
 
   const response = await client.createSubOrganization({
-    type: 'ACTIVITY_TYPE_CREATE_SUB_ORGANIZATION_V7',
+    type: 'ACTIVITY_TYPE_CREATE_SUB_ORGANIZATION_V8',
     timestampMs: nowMs(),
     organizationId: params.organizationId,
     parameters: {
@@ -82,8 +85,8 @@ export async function createSubOrganizationV7(
     },
   });
 
-  const result = response.activity.result.createSubOrganizationResultV7;
-  if (!result) throw new Error('createSubOrganization: missing createSubOrganizationResultV7');
+  const result = response.activity.result.createSubOrganizationResultV8;
+  if (!result) throw new Error('createSubOrganization: missing createSubOrganizationResultV8');
   const rootUserIds = result.rootUserIds;
   if (!rootUserIds || rootUserIds.length === 0) {
     throw new Error('createSubOrganization: result has no rootUserIds');
