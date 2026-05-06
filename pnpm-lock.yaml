@@ -12,8 +12,8 @@ dependencies:
     specifier: ^0.33.0
     version: 0.33.1
   '@cosmjs/encoding':
-    specifier: ^0.33.0
-    version: 0.33.1
+    specifier: ^0.39.0
+    version: 0.39.0
   '@cosmjs/proto-signing':
     specifier: ^0.33.0
     version: 0.33.1
@@ -124,6 +124,14 @@ packages:
       base64-js: 1.5.1
       bech32: 1.1.4
       readonly-date: 1.0.0
+    dev: false
+
+  /@cosmjs/encoding@0.39.0:
+    resolution: {integrity: sha512-+poEaeM8YjGNVtrHLQNWqkhEeDxapjrdpnPCT+JCRh8YNbeHEdftzZLCH5VCBSOtvo7PF0gK1B7sbQbBl6q5pQ==}
+    dependencies:
+      '@scure/base': 2.2.0
+      base64-js: 1.5.1
+      readonly-date-esm: 2.0.0
     dev: false
 
   /@cosmjs/math@0.33.1:
@@ -1242,6 +1250,10 @@ packages:
   /@scure/base@1.2.6:
     resolution: {integrity: sha512-g/nm5FgUa//MCj1gV09zTJTaM6KBAHqLN907YVQqf7zC49+DcO4B1so4ZX07Ef10Twr6nuqYEH9GEggFXA4Fmg==}
     requiresBuild: true
+    dev: false
+
+  /@scure/base@2.2.0:
+    resolution: {integrity: sha512-b8XEupJibegiXV+tDUseI8oLQc8ei3d/4Jkb2RpbHh3MfE054ov3uIz2dhFkB3FI8iwYkEh0gGCApkrYggkPNg==}
     dev: false
 
   /@scure/bip32@1.7.0:
@@ -4776,6 +4788,10 @@ packages:
   /readdirp@5.0.0:
     resolution: {integrity: sha512-9u/XQ1pvrQtYyMpZe7DXKv2p5CNvyVwzUB6uhLAnQwHMSgKMBR62lc7AHljaeteeHXn11XTAaLLUVZYVZyuRBQ==}
     engines: {node: '>= 20.19.0'}
+    dev: false
+
+  /readonly-date-esm@2.0.0:
+    resolution: {integrity: sha512-adlyzz144ofU22kjnnRIN0HPPqIbc5IZvMmMuVtEgMY4mKgNyKqOVb4Fa2GUzE2By4TEPOYoGqDoKRyqmeEuPQ==}
     dev: false
 
   /readonly-date@1.0.0:
