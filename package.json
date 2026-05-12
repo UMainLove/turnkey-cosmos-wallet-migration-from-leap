@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@cosmjs/amino": "^0.33.0",
-    "@noble/curves": "^1.4.0",
+    "@noble/curves": "^2.2.0",
     "@cosmjs/crypto": "^0.33.0",
     "@cosmjs/encoding": "^0.33.0",
     "@cosmjs/proto-signing": "^0.33.0",
